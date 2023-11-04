@@ -1,10 +1,4 @@
-<h1 align="center">
-    CONTRIBUTE
-</h1>
-
----
-
-## Table of Content
+# Table of Content
 
 1. [General](#general)
 2. [Code Format](#code-format)
@@ -12,7 +6,7 @@
 
 ---
 
-## General
+# General
 
 > TL;DR: Be kind to each other
 
@@ -29,27 +23,26 @@
    * **_Hateful speech_**: Use of derogatory or offensive language, slurs, or personal attacks.
    * **_Spam_**: Posting irrelevant or unsolicited content, including excessive self-promotion.
 
-## Code Format
+# Code Format
 
 > Some of the code formats are included in the source code and can be loaded if you are using **_IntelliJ IDEA_**
 
-1. Use spaces for indent (4 spaces). Tab indent will be rejected at PR.
+1. Use spaces for indent (**FOUR** spaces). Tab indent will be rejected at PR.
 2. Follow as close as possible to the existing code style and conventions.
    * Check out files in **_idea/_** folder for details  
 3. Be sure to write clear and concise code and documentation.
-   * Do NOT build a pyramid (at most 3 nested statements are allowed).
+   * Do NOT build a pyramid (at most **THREE** nested statements are allowed).
    * Use easy to understand naming schemes
      - Capitalize first character of a word (except for the very first) if name contains multiple words
      - Abbreviation: **_err_** stands for "**_error_**", do not name it **_e_**
    * A function/method should only do ONE job. 
-   * A class is an idea of all functions/methods inside of it.
+   * A class is an idea of all functions/methods inside it.
 4. If you're adding new features or make significant changes, consider adding relevant tests.
 5. If you're fixing a bug, please provide steps to reproduce the issue if applicable.
 
-## Git Commit Format
+# Git Commit Format
 
 1. Keep the history as linear as possible.
 2. Avoid combining multiple classes to one commit.
-3. A commit is only about one change inside the class.
-4. If one change requires update in multiple classes, then multiple classes in one commit is allowed, but concise commit message is required.
+3. A commit is only about one change inside the class. Except when it affects multiple classes. (_A concise commit message is required in this scenario_)
 
