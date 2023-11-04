@@ -1,13 +1,11 @@
-<h1 align="center">
-    HOME PAGE
-</h1>
-
-## Table of Contents
+# Table of Contents
 
 1. [[Installation Guide|Installation-Guide]]
-2. [[Development|Development]]
-3. [[Contribute|Contribute]]
-4. [License](../tree/latest/LICENSE.md)
+2. Features
+   * [[Tasks|Tasks]]
+3. [[Development|Development]]
+4. [[Contribute|Contribute]]
+5. [License (MIT)](../tree/latest/LICENSE.md)
 
 <p align="center">
   ANDROID VERSION CAN BE FOUND 
