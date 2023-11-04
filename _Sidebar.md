@@ -2,6 +2,9 @@
   <img src="https://i.ibb.co/J5LWQTd/program-icon-128x128.png" alt="App Icon"/>
 </div>
 
+## Features
+1. [[Tasks|Tasks]]
+
 ## [[Installation Guide|Installation-Guide]]
 
 1. [[Requirements|Installation-Guide#requirements]]
