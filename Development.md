@@ -1,10 +1,4 @@
-<h1 align="center">
-    DEVELOPMENT
-</h1>
-
----
-
-## Table of Content
+# Table of Content
 
 1. [Requirements](#requirements)
 2. [Pick Your IDE](#pick-your-ide)
@@ -13,17 +7,17 @@
 
 ---
 
-## Requirements
+# Requirements
 
 > If your system can handle your IDE, then you are good to go.<br>
 > Still, you are going to need some additional programs to get the job done.
 
 1. [**JDK 17**](https://jdk.java.net/) or higher.
 2. [**Maven 3.8**](https://maven.apache.org/download.cgi) or higher. (_If you are using Java IDE such as IntelliJ,
-   Eclipse, NetBeans then you do NOT have to download and install Maven_)
+   Eclipse, NetBeans, then you do NOT have to download and install Maven_)
 3. Java Code Editor/IDE.
 
-## Pick Your IDE
+# Pick Your IDE
 
 > There are a lot of options for you to choose. You can even do it on Notepad from Windows.<br>
 > I personally use **_NetBeans IDE_** for graphical designing and **_IntelliJ IDE_** for everything else.
@@ -35,10 +29,10 @@ Here are my recommendations:
 * [Netbeans](https://netbeans.apache.org/download/)
 * [VSCode](https://code.visualstudio.com/#alt-downloads) / [VSCodium](https://github.com/vscodium/vscodium/releases/tag/1.83.0.23277)
 
-## Setup Working Environment
+# Setup Working Environment
 
-There is no specific configuration for program to work (as it is intended for ease of use/plug and play).<br>
-However, if you are using **_IntelliJ IDEA_** and are looking for some configurations. Here are what I am using:
+There is no specific configuration for the program to work (as it is intended for ease of use/plug and play).<br>
+However, if you are using **_IntelliJ IDEA_** and are looking for some configurations. Here is what I am using:
 
 1. JAR Application
    * Name: Preview
@@ -56,9 +50,9 @@ However, if you are using **_IntelliJ IDEA_** and are looking for some configura
 
 > Placeholders **${...}** must be replaced with actual values.<br>
 > - **${project.build.directory}**: **_target/_** folder located inside source folder.
-> - **${project.version}**: Current version of project.
+> - **${project.version}**: Current version of this project.
 > - **${project.basedir}**: Source folder.
 
-## Testing
+# Testing
 
 To test classes without errors with Log. Please add `-Dlog.enabled=false` to redirect all logs to **System.out** and **System.err**.
